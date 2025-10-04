@@ -1,0 +1,56 @@
+TL,TM,TR,ML,MM,MR,BL,BM,BR,class,random_noise
+ x,b,o,x,x,,b,o,o,True,
+o,O ,b,o,x,x,o,x,x,False,???
+o,b, o ,o,x,b,x,x,o,True,123
+o,o,x,X ,x,b,x,,b,True,123
+o,x,b,x, o,x,o,o,b,True,###
+o,x,x,b,x,  X,o,x,b,True,###
+o,b,b,x,o,x,O  ,x,o,False,???
+x,b,o,o,b,o,x,1,x,True,
+x,x,x,o,b,x,o,b,0,True,###
+x,x,o,x,x,o,o,o,x,True,???
+b,b,x,b,x,o,x,o,b,True,123
+o,x,b,x,x,x,b,o,o,True,
+x,o,b,x,x,o,x,b,o,True,###
+x,x,b,x,b,o,x,o,o,True,123
+x,b,x,o,x,x,o,o,o,False,###
+x,o,x,b,o,x,b,o,b,False,???
+x,x,,x,o,o,x,o,b,True,###
+o,x,b,x,o,x,o,x,o,False,###
+x,x,o,o,o,o,x,x,b,False,123
+x,x,o,o,x,,b,x,o,True,###
+x,b,x,o,x,o,x,b,o,True,123
+o,o,x,o,o,x,x,x,x,True,???
+b,o,x,o,b,x,x,o,x,True,123
+x,x,o,o,x,o,b,x,b,True,123
+o,b,x,b,b,x,b,o,x,True,123
+x,o,x,x,b,x,o,o,o,False,###
+x,b,o,x,o,x,x,b,o,True,###
+o,o,x,x,x,x,b,b,o,True,???
+x,x,x,o,b,x,o,o,b,True,
+b,o,o,x,b,o,x,x,x,True,123
+o,o,x,x,x,x,o,x,o,True,123
+x,b,x,b,o,x,o,o,x,True,???
+x,x,x,o,b,o,b,x,o,True,123
+o,o,x,x,x,o,x,,o,True,???
+x,x,x,o,x,o,b,b,o,True,###
+o,b,x,o,x,o,x,b,x,True,???
+o,x,x,o,o,x,x,o,x,True,
+b,x,x,o,x,,b,x,o,True,###
+x,b,x,o,o,x,o,b,x,True,
+x,x,o,b,b,o,x,b,o,False,123
+b,b,o,x,x,o,x,b,o,False,123
+b,o,x,x,o,o,x,o,x,False,123
+x,o,b,o,x,x,o,b,x,True,???
+o,x,o,b,x,o,b,,x,True,###
+x,o,b,x,x,x,b,o,o,True,???
+x,o,x,x,o,x,o,o,b,False,123
+o,x,x,o,x,x,x,o,o,True,
+o,b,x,o,x,x,o,,o,False,???
+o,x,x,b,x,o,x,o,b,True,###
+b,x,o,b,x,o,b,x,b,True,???
+o,x,x,o,o,x,x,o,x,True,123
+o,b,x,o,x,x,o,,o,False,???
+x,x,x,o,b,x,o,o,b,True,???
+x,x,o,x,x,o,o,o,x,True,123
+x,x,b,x,b,o,x,o,o,True,
